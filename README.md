@@ -24,6 +24,7 @@ Estudante de **Engenharia de Computação** na Universidade São Francisco (USF)
 
 ### 📌 Projetos em Destaque
 
+- [🛡️ **SOC Home Lab (Active Directory + Wazuh + MITRE ATT&CK)**](https://github.com/Eidyyy/soc-home-lab): Laboratório prático de Blue Team/SOC em rede isolada com Active Directory (`soclab.local`), SIEM Wazuh, Sysmon, simulação de ataques e regras customizadas de análise heurística.
 - [☁️ **Azure Enterprise Infrastructure Simulation**](https://github.com/Eidyyy/azure-enterprise-infrastructure): Arquitetura corporativa completa em nuvem com isolamento de ambientes (DEV/QA/PROD), governança RBAC, NSGs, monitoramento proativo e plano de recuperação (DR).
 - [🎯 **Sistema de Detecção de EPI em Tempo Real:**](https://github.com/Eidyyy/epi-detection-raspberry-pi) Visão computacional embarcada em Raspberry Pi com alertas físicos e integração com nuvem.
 
