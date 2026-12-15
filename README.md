@@ -1,39 +1,43 @@
-### Eu sou o Murilo Eidy 
+## Murilo Eidy
 
-Estudante de **Engenharia de Computação** na Universidade São Francisco (USF), com início em **Segurança Cibernética na FIAP no começo de 2027**, focado na prática de **Cibersegurança (Blue Team / SOC)**.
+Estudante de Engenharia de Computação (USF) e ingressante em Segurança Cibernética (FIAP, 2027), com foco prático em **Blue Team**, **Operações de SOC**, **Engenharia de Detecção** e **Resposta a Incidentes**.
 
----
+#### Security & SOC
 
-### 🛡️ Áreas de Atuação & Interesses
-- **Operações de SOC & Monitoramento:** Triagem e análise de logs, investigação de alertas, redução de falsos positivos (tuning de SIEM) e dashboards operacionais (Wazuh Dashboard e Grafana).
-- **Engenharia de Detecção & Resposta a Incidentes:** Criação de regras customizadas de análise heurística, telemetria de endpoint (Sysmon, Windows Event Logs) e rede (Suricata IDS, Wireshark), Active Response (SOAR básico) e mapeamento no MITRE ATT&CK e Cyber Kill Chain.
-- **Sistemas, Redes & Automação:** Ambientes Windows (Active Directory, GPOs, auditoria) e Linux, protocolos de rede (TCP/IP, DNS, SMB, RDP, SSH) e scripts de automação em Bash, PowerShell e Python.
+![Wazuh](https://img.shields.io/badge/Wazuh-24292f?style=flat&logo=wazuh&logoColor=00A9E5)
+![Sysmon](https://img.shields.io/badge/Sysmon-24292f?style=flat)
+![Suricata IDS](https://img.shields.io/badge/Suricata_IDS-24292f?style=flat)
+![OpenSearch](https://img.shields.io/badge/OpenSearch-24292f?style=flat&logo=opensearch&logoColor=005EB8)
+![Grafana](https://img.shields.io/badge/Grafana-24292f?style=flat&logo=grafana&logoColor=F46800)
+![Wireshark](https://img.shields.io/badge/Wireshark-24292f?style=flat&logo=wireshark&logoColor=1679A7)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-24292f?style=flat&logo=virustotal&logoColor=394EFF)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-24292f?style=flat)
 
----
+#### Systems & Networking
 
-### 🛠️ Tecnologias & Ferramentas
+![Linux](https://img.shields.io/badge/Linux-24292f?style=flat&logo=linux&logoColor=FCC624)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-24292f?style=flat&logo=ubuntu&logoColor=E95420)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-24292f?style=flat&logo=kalilinux&logoColor=557C94)
+![Windows Server](https://img.shields.io/badge/Windows_Server-24292f?style=flat)
+![Active Directory](https://img.shields.io/badge/Active_Directory-24292f?style=flat)
+![VMware](https://img.shields.io/badge/VMware-24292f?style=flat&logo=vmware&logoColor=607078)
+![Nginx](https://img.shields.io/badge/Nginx-24292f?style=flat&logo=nginx&logoColor=009639)
 
-![Wazuh](https://img.shields.io/badge/Wazuh-00A9E5?style=for-the-badge&logo=wazuh&logoColor=white)
-![Suricata](https://img.shields.io/badge/Suricata_IDS-EF3B2D?style=for-the-badge&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+#### Automation & Languages
 
----
+![Python](https://img.shields.io/badge/Python-24292f?style=flat&logo=python&logoColor=3776AB)
+![Bash](https://img.shields.io/badge/Bash-24292f?style=flat&logo=gnubash&logoColor=4EAA25)
+![PowerShell](https://img.shields.io/badge/PowerShell-24292f?style=flat)
+![C++](https://img.shields.io/badge/C%2B%2B-24292f?style=flat&logo=cplusplus&logoColor=00599C)
+![Git](https://img.shields.io/badge/Git-24292f?style=flat&logo=git&logoColor=F05032)
 
-### 📌 Projetos em Destaque
+#### Projects
 
-- [🛡️ **SOC Home Lab (Active Directory + Wazuh + Suricata + Grafana)**](https://github.com/Eidyyy/soc-home-lab): Laboratório completo de Blue Team/SOC em rede isolada (`soclab.local`, 5 VMs) com **6 cenários MITRE ATT&CK** validados ao vivo (`T1046`, `T1110.003`, `T1558.003`, `T1550.002`, `T1053.005`, `T1048.003`), **22 regras customizadas de análise heurística**, tuning reduzindo **`-45,5%`** os alertas nível >= 6 (`5.484 → 2.987`), **Active Response (`firewall-drop`)**, scripts de automação/regressão e dashboards versionados no Wazuh Dashboard + Grafana OSS.
-- [☁️ **Azure Enterprise Infrastructure Simulation**](https://github.com/Eidyyy/azure-enterprise-infrastructure): Projeto de arquitetura corporativa com segmentação de ambientes (DEV/QA/PROD), controle de tráfego por NSGs, monitoramento e plano de recuperação (DR).
-- [🎯 **Sistema de Detecção de EPI em Tempo Real**](https://github.com/Eidyyy/epi-detection-raspberry-pi): Visão computacional embarcada em Raspberry Pi com alertas físicos e integração com nuvem.
+- **[soc-home-lab](https://github.com/Eidyyy/soc-home-lab)** — Laboratório de Blue Team/SOC em rede isolada (`Active Directory`, `Wazuh`, `Sysmon`, `Suricata`, `Grafana`): 6 cenários MITRE ATT&CK, 22 regras de análise heurística, tuning (`-45,5%` alertas nível >= 6), Active Response e automação.
+- **[azure-enterprise-infrastructure](https://github.com/Eidyyy/azure-enterprise-infrastructure)** — Arquitetura corporativa segmentada (`DEV/QA/PROD`), controle de tráfego com NSGs, monitoramento e plano de recuperação (DR).
+- **[epi-detection-raspberry-pi](https://github.com/Eidyyy/epi-detection-raspberry-pi)** — Detecção de EPI em tempo real embarcada em Raspberry Pi 3B com TensorFlow Lite, alertas físicos e sincronização em nuvem.
 
----
+#### Contact
 
-### 📬 Conecte-se comigo:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/murilo-eidy)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:murilo12asano@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-24292f?style=flat&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/murilo-eidy)
+[![E-mail](https://img.shields.io/badge/murilo12asano%40gmail.com-24292f?style=flat&logo=gmail&logoColor=EA4335)](mailto:murilo12asano@gmail.com)
