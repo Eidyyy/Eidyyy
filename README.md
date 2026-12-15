@@ -1,4 +1,4 @@
-### Eu sou o Murilo Eidy 👋
+### Eu sou o Murilo Eidy 
 
 Estudante de **Engenharia de Computação** na Universidade São Francisco (USF), com início em **Segurança Cibernética na FIAP no começo de 2027**, focado na prática de **Cibersegurança (Blue Team / SOC)**.
 
