@@ -1,6 +1,6 @@
 ## Murilo Eidy
 
-Estudante de Engenharia de Computação (USF) e ingressante em Segurança Cibernética (FIAP, 2027), com foco prático em **Blue Team**, **Operações de SOC**, **Engenharia de Detecção** e **Resposta a Incidentes**.
+Computer Engineering student (USF) and incoming Cybersecurity student (FIAP, early 2027), focused on **Blue Team**, **SOC Operations**, **Detection Engineering**, and **Incident Response**.
 
 #### Security & SOC
 
@@ -33,11 +33,11 @@ Estudante de Engenharia de Computação (USF) e ingressante em Segurança Cibern
 
 #### Projects
 
-- **[soc-home-lab](https://github.com/Eidyyy/soc-home-lab)** — Laboratório de Blue Team/SOC em rede isolada (`Active Directory`, `Wazuh`, `Sysmon`, `Suricata`, `Grafana`): 6 cenários MITRE ATT&CK, 22 regras de análise heurística, tuning (`-45,5%` alertas nível >= 6), Active Response e automação.
-- **[azure-enterprise-infrastructure](https://github.com/Eidyyy/azure-enterprise-infrastructure)** — Arquitetura corporativa segmentada (`DEV/QA/PROD`), controle de tráfego com NSGs, monitoramento e plano de recuperação (DR).
-- **[epi-detection-raspberry-pi](https://github.com/Eidyyy/epi-detection-raspberry-pi)** — Detecção de EPI em tempo real embarcada em Raspberry Pi 3B com TensorFlow Lite, alertas físicos e sincronização em nuvem.
+- **[soc-home-lab](https://github.com/Eidyyy/soc-home-lab)** — Isolated Blue Team / SOC home lab (`Active Directory`, `Wazuh`, `Sysmon`, `Suricata`, `Grafana`): 6 MITRE ATT&CK scenarios, 22 custom heuristic detection rules, SIEM tuning (`-45.5%` level >= 6 alerts), Active Response, and automation scripts.
+- **[azure-enterprise-infrastructure](https://github.com/Eidyyy/azure-enterprise-infrastructure)** — Segmented enterprise architecture (`DEV/QA/PROD`) with NSG traffic controls, centralized monitoring, and disaster recovery runbooks.
+- **[epi-detection-raspberry-pi](https://github.com/Eidyyy/epi-detection-raspberry-pi)** — Real-time on-device PPE computer vision system on Raspberry Pi 3B with TensorFlow Lite, physical alerts, and cloud sync.
 
 #### Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-24292f?style=flat&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/murilo-eidy)
-[![E-mail](https://img.shields.io/badge/murilo12asano%40gmail.com-24292f?style=flat&logo=gmail&logoColor=EA4335)](mailto:murilo12asano@gmail.com)
+[![Email](https://img.shields.io/badge/murilo12asano%40gmail.com-24292f?style=flat&logo=gmail&logoColor=EA4335)](mailto:murilo12asano@gmail.com)
