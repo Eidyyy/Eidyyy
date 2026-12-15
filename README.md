@@ -27,7 +27,7 @@ Estudante de **Engenharia de Computação** na Universidade São Francisco (USF)
 
 ### 📌 Projetos em Destaque
 
-- [🛡️ **SOC Home Lab (Active Directory + Wazuh + Suricata + Grafana)**](https://github.com/Eidyyy/soc-home-lab) *(Concluído)*: Laboratório completo de Blue Team/SOC em rede isolada (`soclab.local`, 5 VMs) com **6 cenários MITRE ATT&CK** validados ao vivo (`T1046`, `T1110.003`, `T1558.003`, `T1550.002`, `T1053.005`, `T1048.003`), **22 regras customizadas de análise heurística**, tuning reduzindo **`-45,5%`** os alertas nível >= 6 (`5.484 → 2.987`), **Active Response (`firewall-drop`)**, scripts de automação/regressão e dashboards versionados no Wazuh Dashboard + Grafana OSS.
+- [🛡️ **SOC Home Lab (Active Directory + Wazuh + Suricata + Grafana)**](https://github.com/Eidyyy/soc-home-lab): Laboratório completo de Blue Team/SOC em rede isolada (`soclab.local`, 5 VMs) com **6 cenários MITRE ATT&CK** validados ao vivo (`T1046`, `T1110.003`, `T1558.003`, `T1550.002`, `T1053.005`, `T1048.003`), **22 regras customizadas de análise heurística**, tuning reduzindo **`-45,5%`** os alertas nível >= 6 (`5.484 → 2.987`), **Active Response (`firewall-drop`)**, scripts de automação/regressão e dashboards versionados no Wazuh Dashboard + Grafana OSS.
 - [☁️ **Azure Enterprise Infrastructure Simulation**](https://github.com/Eidyyy/azure-enterprise-infrastructure): Projeto de arquitetura corporativa com segmentação de ambientes (DEV/QA/PROD), controle de tráfego por NSGs, monitoramento e plano de recuperação (DR).
 - [🎯 **Sistema de Detecção de EPI em Tempo Real**](https://github.com/Eidyyy/epi-detection-raspberry-pi): Visão computacional embarcada em Raspberry Pi com alertas físicos e integração com nuvem.
 
