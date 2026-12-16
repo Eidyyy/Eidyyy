@@ -1,9 +1,10 @@
-## Murilo Eidy
+<img align="left" width="275" hspace="24" vspace="4" src="./assets/museu-pixel-art.jpg" alt="Murilo Eidy" />
+
+### Murilo Eidy
 
 Computer Engineering student (USF) and incoming Cybersecurity student (FIAP, early 2027), focused on **Blue Team**, **SOC Operations**, **Detection Engineering**, and **Incident Response**.
 
 #### Security & SOC
-
 ![Wazuh](https://img.shields.io/badge/Wazuh-24292f?style=flat&logo=wazuh&logoColor=00A9E5)
 ![Sysmon](https://img.shields.io/badge/Sysmon-24292f?style=flat)
 ![Suricata IDS](https://img.shields.io/badge/Suricata_IDS-24292f?style=flat)
@@ -14,7 +15,6 @@ Computer Engineering student (USF) and incoming Cybersecurity student (FIAP, ear
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-24292f?style=flat)
 
 #### Systems & Networking
-
 ![Linux](https://img.shields.io/badge/Linux-24292f?style=flat&logo=linux&logoColor=FCC624)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-24292f?style=flat&logo=ubuntu&logoColor=E95420)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-24292f?style=flat&logo=kalilinux&logoColor=557C94)
@@ -24,12 +24,15 @@ Computer Engineering student (USF) and incoming Cybersecurity student (FIAP, ear
 ![Nginx](https://img.shields.io/badge/Nginx-24292f?style=flat&logo=nginx&logoColor=009639)
 
 #### Automation & Languages
-
 ![Python](https://img.shields.io/badge/Python-24292f?style=flat&logo=python&logoColor=3776AB)
 ![Bash](https://img.shields.io/badge/Bash-24292f?style=flat&logo=gnubash&logoColor=4EAA25)
 ![PowerShell](https://img.shields.io/badge/PowerShell-24292f?style=flat)
 ![C++](https://img.shields.io/badge/C%2B%2B-24292f?style=flat&logo=cplusplus&logoColor=00599C)
 ![Git](https://img.shields.io/badge/Git-24292f?style=flat&logo=git&logoColor=F05032)
+
+<br clear="left"/>
+
+---
 
 #### Projects
 
