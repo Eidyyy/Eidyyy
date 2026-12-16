@@ -34,7 +34,7 @@ Computer Engineering student (USF) and incoming Cybersecurity student (FIAP, ear
 #### Projects
 
 - **[soc-home-lab](https://github.com/Eidyyy/soc-home-lab)** — Isolated Blue Team / SOC home lab (`Active Directory`, `Wazuh`, `Sysmon`, `Suricata`, `Grafana`): 6 MITRE ATT&CK scenarios, 22 custom heuristic detection rules, SIEM tuning (`-45.5%` level >= 6 alerts), Active Response, and automation scripts.
-- **[azure-enterprise-infrastructure](https://github.com/Eidyyy/azure-enterprise-infrastructure)** — Segmented enterprise architecture (`DEV/QA/PROD`) with NSG traffic controls, centralized monitoring, and disaster recovery runbooks.
+- [linux-home-server](https://github.com/Eidyyy/linux-home-server) — Hardened 24/7 Debian 13 home server on legacy 2010 hardware (`2 GB RAM`, no Docker, `619 MiB` used / `0 B` swap): `AdGuard Home`, `Uptime Kuma`, `Healthchecks.io`, `Vaultwarden`, and `Tailscale` Zero Trust HTTPS.
 - **[epi-detection-raspberry-pi](https://github.com/Eidyyy/epi-detection-raspberry-pi)** — Real-time on-device PPE computer vision system on Raspberry Pi 3B with TensorFlow Lite, physical alerts, and cloud sync.
 
 #### Contact
